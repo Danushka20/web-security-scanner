@@ -1,0 +1,24 @@
+{
+  "duration_seconds": 0.04729,
+  "findings": [],
+  "finished_at": "2026-05-30T10:23:38.921498+00:00",
+  "notes": [
+    "POST forms were skipped. Re-run with --include-post-forms only on systems you control."
+  ],
+  "pages": [
+    {
+      "body_length": 0,
+      "content_type": "",
+      "error": "[Errno -2] Name or service not known",
+      "final_url": "http://https/laptop.lk",
+      "forms": [],
+      "headers": {},
+      "links": [],
+      "requested_url": "http://https/laptop.lk",
+      "set_cookie_headers": [],
+      "status_code": 0
+    }
+  ],
+  "started_at": "2026-05-30T10:23:38.874208+00:00",
+  "target": "http://https:/laptop.lk"
+}

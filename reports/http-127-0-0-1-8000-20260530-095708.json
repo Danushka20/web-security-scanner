@@ -1,0 +1,24 @@
+{
+  "duration_seconds": 0.033783,
+  "findings": [],
+  "finished_at": "2026-05-30T09:57:08.173336+00:00",
+  "notes": [
+    "POST forms were skipped. Re-run with --include-post-forms only on systems you control."
+  ],
+  "pages": [
+    {
+      "body_length": 0,
+      "content_type": "",
+      "error": "[Errno 111] Connection refused",
+      "final_url": "http://127.0.0.1:8000/",
+      "forms": [],
+      "headers": {},
+      "links": [],
+      "requested_url": "http://127.0.0.1:8000/",
+      "set_cookie_headers": [],
+      "status_code": 0
+    }
+  ],
+  "started_at": "2026-05-30T09:57:08.139553+00:00",
+  "target": "http://127.0.0.1:8000"
+}

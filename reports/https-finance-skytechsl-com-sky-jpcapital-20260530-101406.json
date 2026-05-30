@@ -1,0 +1,98 @@
+{
+  "duration_seconds": 0.630664,
+  "findings": [
+    {
+      "category": "security-headers",
+      "detail": "The response does not include the content-security-policy header.",
+      "evidence": "",
+      "method": "",
+      "parameter": "",
+      "remediation": "Add a Content-Security-Policy header to reduce the impact of script injection.",
+      "severity": "medium",
+      "title": "Missing content-security-policy",
+      "url": "https://finance.skytechsl.com/sky/jpcapital/"
+    },
+    {
+      "category": "security-headers",
+      "detail": "The response does not include the x-frame-options header.",
+      "evidence": "",
+      "method": "",
+      "parameter": "",
+      "remediation": "Add X-Frame-Options or frame-ancestors in Content-Security-Policy to reduce clickjacking risk.",
+      "severity": "medium",
+      "title": "Missing x-frame-options",
+      "url": "https://finance.skytechsl.com/sky/jpcapital/"
+    },
+    {
+      "category": "security-headers",
+      "detail": "The response does not include the x-content-type-options header.",
+      "evidence": "",
+      "method": "",
+      "parameter": "",
+      "remediation": "Add X-Content-Type-Options: nosniff to prevent MIME sniffing.",
+      "severity": "medium",
+      "title": "Missing x-content-type-options",
+      "url": "https://finance.skytechsl.com/sky/jpcapital/"
+    },
+    {
+      "category": "security-headers",
+      "detail": "The response does not include the referrer-policy header.",
+      "evidence": "",
+      "method": "",
+      "parameter": "",
+      "remediation": "Add a Referrer-Policy header to control how much referrer data is shared.",
+      "severity": "medium",
+      "title": "Missing referrer-policy",
+      "url": "https://finance.skytechsl.com/sky/jpcapital/"
+    },
+    {
+      "category": "security-headers",
+      "detail": "The response does not include the permissions-policy header.",
+      "evidence": "",
+      "method": "",
+      "parameter": "",
+      "remediation": "Add a Permissions-Policy header to limit browser feature access.",
+      "severity": "medium",
+      "title": "Missing permissions-policy",
+      "url": "https://finance.skytechsl.com/sky/jpcapital/"
+    },
+    {
+      "category": "security-headers",
+      "detail": "HTTPS is in use, but the response does not include Strict-Transport-Security.",
+      "evidence": "",
+      "method": "",
+      "parameter": "",
+      "remediation": "Add HSTS once the site is stable on HTTPS.",
+      "severity": "medium",
+      "title": "Missing strict-transport-security",
+      "url": "https://finance.skytechsl.com/sky/jpcapital/"
+    }
+  ],
+  "finished_at": "2026-05-30T10:14:06.161430+00:00",
+  "notes": [
+    "POST forms were skipped. Re-run with --include-post-forms only on systems you control."
+  ],
+  "pages": [
+    {
+      "body_length": 1028,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null,
+      "final_url": "https://finance.skytechsl.com/sky/jpcapital/",
+      "forms": [],
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000, h3-Q050=\":443\"; ma=2592000, h3-Q046=\":443\"; ma=2592000, h3-Q043=\":443\"; ma=2592000, quic=\":443\"; ma=2592000; v=\"43,46\"",
+        "connection": "close",
+        "content-length": "1028",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Sat, 30 May 2026 10:14:06 GMT",
+        "server": "LiteSpeed"
+      },
+      "links": [],
+      "requested_url": "https://finance.skytechsl.com/sky/jpcapital/",
+      "set_cookie_headers": [],
+      "status_code": 200
+    }
+  ],
+  "started_at": "2026-05-30T10:14:05.530766+00:00",
+  "target": "https://finance.skytechsl.com/sky/jpcapital/"
+}
